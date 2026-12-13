@@ -66,3 +66,4 @@ Aim for 3 to 6 dB on peaks for vocals, and 1 to 2 dB on a mix bus to keep the ma
 Softube and Summit Audio are trademarks of their respective owners. The TLA-100A emulation is a product of Softube AB; this page is an unofficial quick-start guide.
 
 <!-- m:14cf153687 -->
+
